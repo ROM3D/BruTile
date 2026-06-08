@@ -4,27 +4,22 @@ using System.Diagnostics.CodeAnalysis;
 
 namespace BruTile.Tms;
 
-[DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.All)]
 public partial class TileMap
 {
 }
 
-[DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.All)]
 public partial class TileMapBoundingBox
 {
 }
 
-[DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.All)]
 public partial class TileMapTileSets
 {
 }
 
-[DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.All)]
 public partial class TileMapTileFormat
 {
 }
 
-[DynamicallyAccessedMembers(DynamicallyAccessedMemberTypes.All)]
 public partial class TileMapOrigin
 {
 }

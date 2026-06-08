@@ -68,6 +68,6 @@ public class HttpTileSource(
             throw new Exception("Set a User-Agent header that is specific to your application or to this tile service.");
         using var response = await httpClient.SendAsync(requestMessage, cancellationToken);
         response.EnsureSuccessStatusCode();
-        return await response.Content.ReadAsByteArrayAsync(cancellationToken);
+        return await response.Content.ReadAsByteArrayAsync();
     }
 }

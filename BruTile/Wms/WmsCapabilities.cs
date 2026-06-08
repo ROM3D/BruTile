@@ -247,7 +247,7 @@ public class WmsCapabilities
 
     internal static Uri CompleteGetCapabilitiesRequest(Uri serverUrl)
     {
-        ArgumentNullException.ThrowIfNull(serverUrl);
+        if (serverUrl == null) throw new ArgumentNullException(nameof(serverUrl));
 
         if (string.IsNullOrWhiteSpace(serverUrl.Scheme))
             throw new ArgumentException("The url provides no schema");

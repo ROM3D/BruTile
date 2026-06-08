@@ -371,7 +371,7 @@ public class WmtsCapabilitiesParser
         var unitsPerPixel = tileMatrix.ScaleDenominator * ScaleHint / metersPerUnit;
         if (unitsPerPixel == 0 || double.IsNaN(unitsPerPixel))
         {
-            ArgumentNullException.ThrowIfNull(scaleSet);
+            if (scaleSet == null) throw new ArgumentNullException(nameof(scaleSet));
             unitsPerPixel = scaleSet[tileMatrix.ScaleDenominator].GetValueOrDefault(0d);
         }
 
